@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Evoluție</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">IA</div>
+        <nav>
+            <a href="#" onclick="showSection('hero')">Acasă</a>
+            <a href="#" onclick="showSection('istorie')">Istorie</a>
+            <a href="#" onclick="showSection('tipuri')">Tehnologii</a>
+            <a href="#" onclick="showSection('aplicatii')">Impact</a>
+            <a href="#" onclick="showSection('viitor')">Viitor</a>
+        </nav>
+    </header>
+
+    <div class="video-container">
+        <video autoplay muted loop id="hero-video">
+            <source src="images/background.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <main id="main-content">
+        <section id="hero" class="content-section active">
+            <div class="hero-inner">
+                <h1 id="typewriter" class="blue-title">Evoluția Inteligenței Artificiale</h1>
+                <p class="fade-in">Următoarea etapă a evoluției este digitală.</p>
+            </div>
+        </section>
+
+        <section id="istorie" class="content-section">
+            <div class="scroll-box">
+                <h2 class="sub-title">Geneza Digitală</h2>
+                <img src="images/istorie.jpg" alt="Istorie" class="animate-appear">
+                <p class="animate-appear">Istoria IA începe cu mult înainte de calculatoarele moderne. În antichitate, miturile despre ființe artificiale prevesteau dorința noastră de a crea viață. Totuși, bazele științifice au fost puse de Alan Turing în 1950 prin lucrarea "Computing Machinery and Intelligence".</p>
+                <p class="animate-appear">Anii '60 au adus ELIZA, primul chatbot, iar anii '80 au introdus rețelele neuronale. Astăzi, ne aflăm în epoca "Big Data", unde puterea imensă de calcul permite algoritmilor să învețe singuri din miliarde de exemple.</p>
+            </div>
+        </section>
+
+        <section id="tipuri" class="content-section">
+            <div class="scroll-box">
+                <h2 class="sub-title">Arhitecturi de Învățare</h2>
+                <img src="images/tipuri.jpg" alt="Tipuri" class="animate-appear">
+                <div class="grid-info animate-appear">
+                    <div class="grid-item">
+                        <h3>Narrow AI (ANI)</h3>
+                        <p>Sistemele pe care le folosim zilnic: recunoașterea facială pe telefon sau asistenții vocali. Deși par inteligente, ele sunt limitate la o singură sarcină.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>General AI (AGI)</h3>
+                        <p>O mașină care poate învăța și rezolva probleme la fel de flexibil ca un creier uman, adaptându-se singură la situații noi.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Super AI (ASI)</h3>
+                        <p>O entitate teoretică ce depășește orice om în orice domeniu, ridicând întrebări fundamentale despre viitor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="aplicatii" class="content-section">
+            <div class="scroll-box">
+                <h2 class="sub-title">Impact Global</h2>
+                <img src="images/aplicatii.jpg" alt="Impact" class="animate-appear">
+                <p class="animate-appear">Impactul IA este vizibil în fiecare industrie. În medicină, algoritmii pot detecta boli din imagini radiologice cu o precizie uimitoare. În agricultură, dronele monitorizează sănătatea culturilor bob cu bob.</p>
+                <p class="animate-appear">În sectorul financiar, IA analizează tranzacțiile în milisecunde pentru a opri fraudele, redefinind eficiența modernă.</p>
+            </div>
+        </section>
+
+        <section id="viitor" class="content-section">
+            <div class="scroll-box">
+                <h2 class="sub-title">Orizontul Etic</h2>
+                <img src="images/viitor.jpg" alt="Viitor" class="animate-appear">
+                <p class="animate-appear">Viitorul nu este doar despre viteză, ci despre control. Etica IA se concentrează pe evitarea prejudecăților în algoritmi și pe transparența deciziilor luate de rețelele neuronale.</p>
+                <p class="animate-appear">Cum va arăta piața muncii? Cum vom defini drepturile unei entități digitale? Acestea sunt întrebările esențiale ale secolului nostru.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
